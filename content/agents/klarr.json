@@ -1,0 +1,55 @@
+{
+  "id": "klarr",
+  "name": "Klarr",
+  "slug": "klarr",
+  "description": "Lets independent restaurants manage bookings, customers, menus, opening hours and review replies from an AI assistant via a hosted remote MCP server.",
+  "providerName": "EDIREF",
+  "providerUrl": "https://www.klarr.net/en",
+  "agentUrl": "https://www.klarr.net/aide/en/connecteur-ia",
+  "categories": [
+    "scheduling",
+    "customer-support",
+    "productivity"
+  ],
+  "tags": [
+    "restaurant-management",
+    "table-bookings",
+    "hospitality-saas",
+    "remote-mcp",
+    "menu-management",
+    "review-replies",
+    "opening-hours"
+  ],
+  "skills": [
+    {
+      "id": "manage-table-bookings",
+      "name": "Manage Table Bookings",
+      "description": "Checks tonight's restaurant reservations, accepts or declines booking requests, and updates seating status from an AI assistant."
+    },
+    {
+      "id": "update-menus-and-hours",
+      "name": "Update Menus & Hours",
+      "description": "Updates restaurant menus, daily specials, opening hours, and exceptional closures directly from an MCP client."
+    },
+    {
+      "id": "draft-review-replies",
+      "name": "Draft Review Replies",
+      "description": "Reads customer profiles and drafts replies to restaurant reviews so the owner stays in control before publishing."
+    }
+  ],
+  "authType": "oauth2",
+  "supportsStreaming": true,
+  "supportsPushNotifications": false,
+  "status": "published",
+  "featured": false,
+  "verified": false,
+  "tier": "premium",
+  "discoveredBy": "manual",
+  "accessMethods": [
+    "mcp"
+  ],
+  "mcpEndpoint": "https://www.klarr.net/mcp",
+  "quickstartUrl": "https://www.klarr.net/aide/en/connecteur-ia",
+  "createdAt": "2026-12-12T22:00:00.000Z",
+  "updatedAt": "2026-12-12T22:00:00.000Z"
+}
